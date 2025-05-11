@@ -1,33 +1,97 @@
-<html>
-<h3>🧭 <strong>Navegación por enlaces</strong></h3>
+# 📘 Vimium - Comandos más usados
 
-Comando | Acción
--- | --
-f | Muestra todos los enlaces en pantalla para abrirlos en la misma pestaña
-F | Muestra todos los enlaces para abrirlos en una nueva pestaña
-gf | Abre el enlace que apunta a una imagen o archivo como texto
-;o | Abrir URL o buscar con autocompletado
-;O | Igual que ;o, pero en nueva pestaña
+## 🧭 Navegación por enlaces
 
+| Comando | Acción |
+|--------|--------|
+| `f`    | Muestra todos los enlaces en pantalla para abrirlos en la misma pestaña |
+| `F`    | Muestra todos los enlaces para abrirlos en una nueva pestaña |
+| `gf`   | Abre el enlace que apunta a una imagen o archivo como texto |
+| `;o`   | Abrir URL o buscar con autocompletado |
+| `;O`   | Igual que `;o`, pero en nueva pestaña |
 
-<hr>
-<h3>🧩 <strong>Comandos especiales de configuración</strong></h3>
-<p>Estos se definen en las <em>Opciones</em> de Vimium:</p>
-<ul>
-<li>
-<p><strong><code inline="">map</code></strong>: Asigna un atajo personalizado (por ejemplo, <code inline="">map &lt;c-d&gt; scrollPageDown</code>).</p>
-</li>
-<li>
-<p><strong><code inline="">unmap</code></strong>: Elimina un atajo existente.</p>
-</li>
-<li>
-<p><strong><code inline="">mapkey</code></strong>: Igual que <code inline="">map</code>, pero con nombre de función.</p>
-</li>
-<li>
-<p><strong><code inline="">set</code></strong>: Cambia configuraciones (por ejemplo, <code inline="">set smoothScroll true</code>).</p>
-</li>
-</ul>
-<hr>
-<p>¿Deseas que te prepare un resumen visual o una hoja estilo <em>cheatsheet</em> en PDF?</p></body></html><!--EndFragment-->
-</body>
-</html>
+---
+
+## 🔍 Búsqueda
+
+| Comando | Acción |
+|--------|--------|
+| `/`    | Buscar texto en la página |
+| `n`    | Ir al siguiente resultado |
+| `N`    | Ir al resultado anterior |
+
+---
+
+## 📜 Desplazamiento por página
+
+| Comando | Acción |
+|--------|--------|
+| `j`    | Bajar |
+| `k`    | Subir |
+| `h`    | Izquierda |
+| `l`    | Derecha |
+| `d`    | Media página abajo |
+| `u`    | Media página arriba |
+| `gg`   | Ir al inicio de la página |
+| `G`    | Ir al final de la página |
+| `r`    | Recargar página |
+| `yy`   | Copiar la URL actual |
+| `p`    | Abrir URL desde el portapapeles |
+| `P`    | Abrir en nueva pestaña desde portapapeles |
+
+---
+
+## 🗂️ Manejo de pestañas
+
+| Comando | Acción |
+|--------|--------|
+| `J`    | Ir a la pestaña de la izquierda |
+| `K`    | Ir a la pestaña de la derecha |
+| `g0`   | Ir a la primera pestaña |
+| `g$`   | Ir a la última pestaña |
+| `t`    | Abrir una nueva pestaña con autocompletado |
+| `T`    | Cambiar a pestaña con nombre (autocompletado) |
+| `x`    | Cerrar pestaña actual |
+| `X`    | Reabrir última pestaña cerrada |
+
+---
+
+## 📚 Historial y navegación
+
+| Comando | Acción |
+|--------|--------|
+| `H`    | Atrás en el historial |
+| `L`    | Adelante en el historial |
+
+---
+
+## 🔖 Marcadores
+
+| Comando | Acción |
+|--------|--------|
+| `m[a-zA-Z]` | Marcar posición actual con una letra |
+| `'[a-zA-Z]` | Ir a un marcador previamente guardado |
+| `B`    | Abrir marcador (con autocompletado) |
+
+---
+
+## ⚙️ Otros útiles
+
+| Comando | Acción |
+|--------|--------|
+| `gi`   | Ir al siguiente campo de entrada |
+| `v`    | Entrar en "modo enfoque" para escribir en campos |
+| `i`    | Entrar en "modo inserción" (ignora comandos de Vimium) |
+| `Esc`  | Salir del modo inserción o enfoque |
+| `?`    | Mostrar ayuda de Vimium (overlay con todos los comandos) |
+
+---
+
+## 🧩 Comandos especiales de configuración
+
+Estos se definen en las **Opciones** de Vimium:
+
+- `map`: Asigna un atajo personalizado (ejemplo: `map <c-d> scrollPageDown`)
+- `unmap`: Elimina un atajo existente
+- `mapkey`: Igual que `map`, pero con nombre de función
+- `set`: Cambia configuraciones (ejemplo: `set smoothScroll true`)
